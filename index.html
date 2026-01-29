@@ -1,0 +1,123 @@
+
+<html>
+<head>
+    <title>Sistemul Solar</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: #4da6ff;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 20px;
+        }
+
+        /* containerul */
+        .container {
+            overflow: hidden;
+            white-space: nowrap;
+            margin-top: 20px;
+        }
+
+        /* banda care se mișcă */
+        .banda {
+            display: inline-block;
+            animation: miscare 20s linear infinite;
+        }
+
+        .banda img {
+            width: 100px;
+            margin: 10px;
+        }
+
+        @keyframes miscare {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            margin-top: 30px;
+        }
+
+        table, th, td {
+            border: 1px solid #4da6ff;
+        }
+
+        th, td {
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Sistemul Solar</h1>
+
+<!-- PLANETE ÎN MIȘCARE CONTINUĂ -->
+<div class="container">
+    <div class="banda">
+        <!-- setul 1 -->
+        <img src="Mercur.jpg">
+        <img src="Venus.jpg">
+        <img src="earth.jpg">
+        <img src="mars.jpg">
+        <img src="jupiter.jpg">
+        <img src="saturn.jpg">
+        <img src="Uranus.jpg">
+        <img src="neptune.jpg">
+
+        <!-- setul 2 (copie pentru buclă reală) -->
+        <img src="Mercur.jpg">
+        <img src="Venus.jpg">
+        <img src="earth.jpg">
+        <img src="mars.jpg">
+        <img src="jupiter.jpg">
+        <img src="saturn.jpg">
+        <img src="Uranus.jpg">
+        <img src="neptune.jpg">
+    </div>
+</div>
+
+<p>
+Planetele sunt corpuri cerești care se rotesc în jurul Soarelui.
+</p>
+
+<h2>Lista planetelor</h2>
+<ul>
+    <li>Mercur</li>
+    <li>Venus</li>
+    <li>Pământ</li>
+    <li>Marte</li>
+    <li>Jupiter</li>
+    <li>Saturn</li>
+    <li>Uranus</li>
+    <li>Neptun</li>
+</ul>
+
+<h2>Informații despre planete</h2>
+<table>
+    <tr>
+        <th>Planetă</th>
+        <th>Tip</th>
+    </tr>
+    <tr><td>Mercur</td><td>Stâncoasă</td></tr>
+    <tr><td>Venus</td><td>Stâncoasă</td></tr>
+    <tr><td>Pământ</td><td>Stâncoasă</td></tr>
+    <tr><td>Marte</td><td>Stâncoasă</td></tr>
+    <tr><td>Jupiter</td><td>Gazoasă</td></tr>
+    <tr><td>Saturn</td><td>Gazoasă</td></tr>
+    <tr><td>Uranus</td><td>Gazoasă</td></tr>
+    <tr><td>Neptun</td><td>Gazoasă</td></tr>
+</table>
+
+</body>
+</html>
+
